@@ -4,3 +4,7 @@
 
 /.vs
 /req.txt
+/cifar
+/mnist/MNIST/raw
+/src/__pycache__
+/outp
